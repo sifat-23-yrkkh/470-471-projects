@@ -1,0 +1,9 @@
+.confram{
+    background: green;
+    float: right;
+    border: none;
+    padding: 14px;
+    color: white;
+    font-weight: bold;
+    border-radius: 13px;
+}
